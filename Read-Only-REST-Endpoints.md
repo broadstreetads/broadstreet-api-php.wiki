@@ -4,6 +4,8 @@ All API calls take an access token as a parameter. Every network administrator h
 
 The API base URL is: https://api.broadstreetads.com
 
+All endpoints return JSON unless otherwise noted to return a CSV
+
 And example of an API call to retrieve a list of accessible networks would be: https://api.broadstreetads.com/api/0/networks?access-token=ACCESS_TOKEN_HERE
 
 # Networks
