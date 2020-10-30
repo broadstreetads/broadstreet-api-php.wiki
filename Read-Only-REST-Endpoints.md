@@ -57,6 +57,7 @@ GET /networks/NETWORKID/advertisers/ADVERTISERID/campaigns/CAMPAIGN_ID/campaign_
 This endpoint takes additional query string parameters:
 
 month: A numeric digit representing the month, such as "1" for January
+
 year: Four digits representing the year, like "2020"
 
 ## Global Advertisement Records as CSV
@@ -66,6 +67,7 @@ GET /networks/NETWORKID/performance.csv
 This endpoint takes additional query string parameters:
 
 start_date: A date to start reporting on in yyyy-mm-dd format, like "2020-01-01"
+
 end_date: A date to end reporting on, inclusive, in yyyy-mm-dd format, like "2020-01-31"
 
 ## General Reporting
@@ -75,6 +77,9 @@ GET /api/1/records
 This endpoint takes additional query string parameters:
 
 type (required): The entity you are reporting on. Options: `advertiser`, `campaign`, `advertiser`
+
 id (required): The ID of the entity you are reporting on, like 12345 (for example, and ID in the results that back back from a LIST or SHOW method. The API user must have access to the entity passed in
+
 start_date: A date to start reporting on in yyyy-mm-dd format, like "2020-01-01"
+
 end_date: A date to end reporting on, inclusive, in yyyy-mm-dd format, like "2020-01-31"
