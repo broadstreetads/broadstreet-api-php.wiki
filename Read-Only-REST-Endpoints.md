@@ -46,6 +46,8 @@ GET /api/0/networks/NETWORKID/advertisers/ADVERTISERID/campaigns
 
 # Reports
 
+Note the difference in the base URI below
+
 ## Monthly Campaign Records as CSV
 
 GET /networks/NETWORKID/advertisers/ADVERTISERID/campaigns/CAMPAIGN_ID/campaign_records.csv?month=9&year=2018
@@ -55,4 +57,22 @@ This endpoint takes additional query string parameters:
 month: A numeric digit representing the month, such as "1" for January
 year: Four digits representing the year, like "2020"
 
+## Global Advertisement Records as CSV
 
+GET /networks/5936/performance.csv
+
+This endpoint takes additional query string parameters:
+
+start_date: A date to start reporting on in yyy-mm-dd format, like "2020-01-01"
+end_date: A date to end reporting on, inclusive, in yyy-mm-dd format, like "2020-01-31"
+
+## General Reporting
+
+GET /api/1/records
+
+This endpoint takes additional query string parameters:
+
+type (required): The entity you are reporting on. Options: `advertiser`, `campaign`, `advertiser`
+id (required): The ID of the entity you are reporting on, like 12345 (for example, and ID in the results that back back from a LIST or SHOW method.
+start_date: A date to start reporting on in yyy-mm-dd format, like "2020-01-01"
+end_date: A date to end reporting on, inclusive, in yyy-mm-dd format, like "2020-01-31"
